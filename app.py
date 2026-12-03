@@ -368,7 +368,7 @@ heading = ttk.Label(
 heading.pack(pady=15)
 
 
-# Learner input form.
+# The learner input form.
 form = ttk.LabelFrame(root, text="Learner Information", padding=12)
 form.pack(fill="x", padx=15, pady=5)
 
@@ -418,7 +418,7 @@ ttk.Button(
     command=open_guessing_game
 ).grid(row=0, column=6, padx=5)
 
-# Learner records table.
+# The learner records table.
 table_frame = ttk.LabelFrame(root, text="Saved Learner Records", padding=10)
 table_frame.pack(fill="both", expand=True, padx=15, pady=5)
 
@@ -442,7 +442,7 @@ learner_table.pack(fill="both", expand=True)
 learner_table.bind("<<TreeviewSelect>>", select_record)
 
 
-# Status message.
+# Show status message.
 status_label = ttk.Label(
     root,
     text=startup_message,

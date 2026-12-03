@@ -42,6 +42,7 @@ def validate_row(row):
         learner_type = row["learner_type"].strip().title()
         date_text = row["registered_on"].strip()
 
+# Validation checks
         if not learner_id:
             raise ValueError("Learner ID is missing.")
 
